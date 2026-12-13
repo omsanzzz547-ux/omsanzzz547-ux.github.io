@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>RED NIGHT — Membership WhatsApp</title>
+<style>
+:root{--bg:#080808;--panel:#121212;--red:#e50920;--red2:#8f0012;--text:#f4eeee;--muted:#b8aeb0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#4b0710 0,transparent 42%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#fff 0.6px,transparent .6px);background-size:19px 19px}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #3a1118;background:#080808c9;position:sticky;top:0;backdrop-filter:blur(12px);z-index:5}
+.logo{font-weight:900;letter-spacing:3px;color:#fff}.logo span{color:var(--red)}
+nav a{color:#ddd;text-decoration:none;margin-left:22px;font-size:13px}
+.hero{padding:95px 20px 75px;text-align:center;position:relative}
+.eyebrow{color:#ff5364;letter-spacing:5px;font-size:11px;font-weight:bold}
+h1{font-size:clamp(38px,8vw,76px);line-height:.98;margin:18px 0;text-transform:uppercase;text-shadow:0 0 25px #b0001b}
+h1 span{color:var(--red)}
+.hero p{color:var(--muted);max-width:600px;margin:18px auto 28px;line-height:1.7}
+.btn{display:inline-block;background:linear-gradient(120deg,var(--red),var(--red2));color:white;text-decoration:none;padding:14px 24px;border-radius:5px;font-weight:bold;letter-spacing:1px;box-shadow:0 8px 28px #d0002638}
+section{padding:48px 7%;position:relative}
+.section-title{text-align:center;margin:0 0 10px;font-size:30px;text-transform:uppercase}
+.section-sub{text-align:center;color:var(--muted);margin:0 auto 34px;max-width:560px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1120px;margin:auto}
+.card{background:linear-gradient(160deg,#191919,#0d0d0d);border:1px solid #48202a;border-radius:10px;padding:25px;position:relative;overflow:hidden;box-shadow:0 15px 40px #0008}
+.card:before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+.card.featured{border-color:#b80d26;transform:translateY(-8px)}
+.tag{font-size:10px;color:#ff7180;letter-spacing:3px;font-weight:bold}
+.card h3{font-size:23px;margin:12px 0 5px}
+.price{font-size:35px;font-weight:900;margin:14px 0 20px}.price small{font-size:13px;color:var(--muted);font-weight:normal}
+ul{list-style:none;padding:0;margin:0 0 22px}li{padding:10px 0;border-bottom:1px solid #ffffff12;color:#ddd;font-size:13px;line-height:1.5}
+li:before{content:"✦";color:var(--red);margin-right:9px}
+.note{max-width:900px;margin:35px auto 0;padding:18px;border-left:3px solid var(--red);background:#180b0e;color:#cfc2c4;font-size:13px;line-height:1.7}
+.contact{text-align:center;background:linear-gradient(180deg,transparent,#21070d 100%);padding-bottom:75px}
+footer{text-align:center;padding:25px;color:#756c6e;font-size:12px;border-top:1px solid #32121a}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.card.featured{transform:none}nav a{margin-left:10px;font-size:12px}header{padding:18px 5%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">RED<span>NIGHT</span></div>
+  <nav><a href="#paket">PAKET</a><a href="#info">INFO</a><a href="#kontak">KONTAK</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="eyebrow">DARK COMMUNITY • WHATSAPP</div>
+    <h1>JOIN THE<br><span>RED SIDE</span></h1>
+    <p>Gabung komunitas WhatsApp dengan pilihan role dan akses sesuai kebutuhanmu. Pilih paket, baca ketentuannya, lalu hubungi admin.</p>
+    <a class="btn" href="#paket">LIHAT PAKET</a>
+  </div>
+
+  <section id="paket">
+    <h2 class="section-title">Pilih <span style="color:#e50920">Role</span> Kamu</h2>
+    <p class="section-sub">Tiga pilihan membership dengan biaya dan fasilitas yang berbeda.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="tag">01 / STARTER</div>
+        <h3>ROLE MEMBER</h3>
+        <div class="price">6K <small>/ sekali daftar</small></div>
+        <ul>
+          <li>Wajib storan 2K</li>
+          <li>Akses fitur komunitas dasar</li>
+          <li>Akses pembaruan standar</li>
+          <li>Tidak termasuk seluruh fitur premium</li>
+        </ul>
+        <a class="btn" href="#kontak">PILIH MEMBER</a>
+      </article>
+      <article class="card featured">
+        <div class="tag">02 / POPULAR</div>
+        <h3>ROLE RESELLER</h3>
+        <div class="price">15K <small>/ sekali daftar</small></div>
+        <ul>
+          <li>Wajib storan 1K per minggu</li>
+          <li>Bisa menawarkan role Member</li>
+          <li>Bisa mengundang member ke grup komunitas</li>
+          <li>Akses fitur tambahan tertentu</li>
+          <li>Akses pembaruan penuh</li>
+        </ul>
+        <a class="btn" href="#kontak">PILIH RESELLER</a>
+      </article>
+      <article class="card">
+        <div class="tag">03 / PREMIUM</div>
+        <h3>ROLE ADMIN</h3>
+        <div class="price">25K <small>/ sekali daftar</small></div>
+        <ul>
+          <li>Tidak ada storan mingguan</li>
+          <li>Bisa menawarkan role Reseller dan Member</li>
+          <li>Bisa mengundang member ke grup komunitas</li>
+          <li>Hak admin komunitas sesuai aturan grup</li>
+          <li>Akses seluruh fitur komunitas yang tersedia</li>
+          <li>Akses pembaruan penuh</li>
+        </ul>
+        <a class="btn" href="#kontak">PILIH ADMIN</a>
+      </article>
+    </div>
+    <div class="note" id="info"><strong style="color:#ff5364">CATATAN:</strong> Fitur komunitas digunakan secara wajar dan sesuai aturan WhatsApp. Paket ini tidak mencakup spam, gangguan akun, eksploitasi bug, atau aktivitas yang merugikan pengguna lain. Pastikan detail pembayaran dan fasilitas dikonfirmasi kepada admin sebelum bergabung.</div>
+  </section>
+
+  <section class="contact" id="kontak">
+    <div class="eyebrow">READY TO JOIN?</div>
+    <h2 class="section-title">Hubungi <span style="color:#e50920">Admin</span></h2>
+    <p class="section-sub">Tanyakan ketersediaan role, cara pembayaran, dan ketentuan terbaru.</p>
+    <a class="btn" href="https://wa.me/" target="_blank" rel="noopener">CHAT VIA WHATSAPP</a>
+    <p style="font-size:11px;color:#887d80;margin-top:14px">Ganti tautan WhatsApp di file HTML dengan nomor admin kamu.</p>
+  </section>
+</main>
+<footer>© 2026 RED NIGHT COMMUNITY • DARK THEME</footer>
+</body>
+</html>
